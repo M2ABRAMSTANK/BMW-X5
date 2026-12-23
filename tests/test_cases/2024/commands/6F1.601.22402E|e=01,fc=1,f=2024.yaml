@@ -1,0 +1,7 @@
+command_id: 6F1.601.22402E|e=01,fc=1,f=2024
+test_cases:
+- expected_values:
+    X5_01_POWER_ON_COUNT: 5308
+  response: |-
+    601F1100762402E0000
+    601F12114BC

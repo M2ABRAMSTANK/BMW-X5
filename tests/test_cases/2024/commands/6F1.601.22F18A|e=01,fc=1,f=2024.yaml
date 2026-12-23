@@ -1,0 +1,5 @@
+command_id: 6F1.601.22F18A|e=01,fc=1,f=2024
+test_cases:
+- expected_values:
+    X5_01_SUPPLIER: 150
+  response: 601F10662F18A000096

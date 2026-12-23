@@ -1,0 +1,7 @@
+command_id: 6F1.601.224026|e=01,fc=1,f=2024
+test_cases:
+- expected_values:
+    X5_01_SYSTEM_TIME_ALT: 97470351
+  response: |-
+    601F1100762402605CF
+    601F121478F

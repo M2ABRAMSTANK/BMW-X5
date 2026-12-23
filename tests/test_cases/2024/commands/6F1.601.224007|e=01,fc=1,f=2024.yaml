@@ -1,0 +1,8 @@
+command_id: 6F1.601.224007|e=01,fc=1,f=2024
+test_cases:
+- expected_values:
+    X5_01_SUPPLY_V: 14.629
+  response: 601F1056240073925
+- expected_values:
+    X5_01_SUPPLY_V: 14.646
+  response: 601F1056240073936

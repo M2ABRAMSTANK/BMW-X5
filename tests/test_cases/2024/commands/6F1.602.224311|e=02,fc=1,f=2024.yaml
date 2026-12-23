@@ -1,0 +1,8 @@
+command_id: 6F1.602.224311|e=02,fc=1,f=2024
+test_cases:
+- expected_values:
+    X5_02_LINK_V: 45.146
+  response: 602F105624311B05A
+- expected_values:
+    X5_02_LINK_V: 45.127
+  response: 602F105624311B047

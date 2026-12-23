@@ -1,0 +1,5 @@
+command_id: 6F1.601.22F150|e=01,fc=1,f=2024
+test_cases:
+- expected_values:
+    X5_01_DIAG_INDEX: 993472
+  response: 601F10662F1500F28C0

@@ -1,0 +1,6 @@
+command_id: 6F1.601.224036|e=01,fc=1,f=2024
+test_cases:
+- expected_values:
+    X5_01_OP_STATE: 3
+    X5_01_ENERGY_STATE: 3
+  response: 601F1056240360303

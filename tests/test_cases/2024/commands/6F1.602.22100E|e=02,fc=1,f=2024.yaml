@@ -1,0 +1,5 @@
+command_id: 6F1.602.22100E|e=02,fc=1,f=2024
+test_cases:
+- expected_values:
+    X5_02_EXT_MODE: 0
+  response: 602F10462100E00

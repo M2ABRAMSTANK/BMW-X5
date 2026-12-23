@@ -1,0 +1,5 @@
+command_id: 6F1.601.22F186|e=01,fc=1,f=2024
+test_cases:
+- expected_values:
+    X5_01_SESSION_CODE: 1
+  response: 601F10462F18601

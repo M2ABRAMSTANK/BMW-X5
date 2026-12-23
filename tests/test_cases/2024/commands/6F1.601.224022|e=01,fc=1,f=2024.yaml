@@ -1,0 +1,7 @@
+command_id: 6F1.601.224022|e=01,fc=1,f=2024
+test_cases:
+- expected_values:
+    X5_01_OPERATING_AT_CLEAR: 7433855
+  response: |-
+    601F110076240220071
+    601F1216E7F

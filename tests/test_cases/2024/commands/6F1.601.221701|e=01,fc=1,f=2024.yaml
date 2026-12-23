@@ -1,0 +1,7 @@
+command_id: 6F1.601.221701|e=01,fc=1,f=2024
+test_cases:
+- expected_values:
+    X5_01_SYSTEM_TIME: 97465966
+  response: |-
+    601F1100762170105CF
+    601F121366E

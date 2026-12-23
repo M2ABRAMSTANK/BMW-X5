@@ -1,0 +1,7 @@
+command_id: 6F1.602.222502|e=02,fc=1,f=2024
+test_cases:
+- expected_values:
+    X5_02_PROGRAM_COUNT: 6
+  response: |-
+    602F110076225020000
+    602F1210006

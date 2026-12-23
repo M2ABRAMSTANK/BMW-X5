@@ -1,0 +1,7 @@
+command_id: 6F1.602.224240|e=02,fc=1,f=2024
+test_cases:
+- expected_values:
+    X5_02_SHUNT_CURRENT: 1.376
+  response: |-
+    602F110076242400000
+    602F1210560

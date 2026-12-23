@@ -1,0 +1,7 @@
+command_id: 6F1.602.224140|e=02,fc=1,f=2024
+test_cases:
+- expected_values:
+    X5_02_CURRENT_CAL: 99.3
+  response: |-
+    602F110096241400000
+    602F12103E10000

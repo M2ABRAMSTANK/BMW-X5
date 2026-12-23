@@ -1,0 +1,5 @@
+command_id: 6F1.602.222503|e=02,fc=1,f=2024
+test_cases:
+- expected_values:
+    X5_02_PROGRAM_LIMIT: 10000
+  response: 602F1056225032710

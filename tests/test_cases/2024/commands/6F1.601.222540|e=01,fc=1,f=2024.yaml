@@ -1,0 +1,5 @@
+command_id: 6F1.601.222540|e=01,fc=1,f=2024
+test_cases:
+- expected_values:
+    X5_01_STORED_DISTANCE: 55951
+  response: 601F10662254000DA8F
